@@ -1,0 +1,80 @@
+{
+    "summary": {
+        "total_records": 10,
+        "mean": 71,
+        "min": 35,
+        "max": 95,
+        "threshold": 60
+    },
+    "branch_stats": {
+        "CSE": {
+            "count": 4,
+            "mean": 81.75,
+            "min": 55,
+            "max": 95
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 57.33,
+            "min": 35,
+            "max": 72
+        },
+        "IT": {
+            "count": 3,
+            "mean": 70.33,
+            "min": 45,
+            "max": 88
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aman",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Rahul",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Priya",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Rohan",
+            "Branch": "ECE",
+            "Score": 65,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Anjali",
+            "Branch": "IT",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Karan",
+            "Branch": "IT",
+            "Score": 78,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Pooja",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        }
+    ]
+}
