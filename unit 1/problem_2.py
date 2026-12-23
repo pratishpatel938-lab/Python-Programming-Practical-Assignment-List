@@ -4,7 +4,7 @@ Using tuple unpacking and loops, compute each student's total, percentage, and l
 the class topper, lowest scorer, subject-wise averages, count of students passing all subjects, and a ranked tuple 
 of student names sorted by percentage using formatted output.'''
 # Immutable Student Gradebook Analytics
-
+# Pratish patel (RU-25-11002)
 students = ()
 
 n = int(input("Enter number of students: "))

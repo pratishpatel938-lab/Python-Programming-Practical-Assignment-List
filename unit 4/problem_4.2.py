@@ -1,3 +1,4 @@
+# Pratish patel (RU-25-11002)
 import numpy as np
 
 rng = np.random.default_rng(42)

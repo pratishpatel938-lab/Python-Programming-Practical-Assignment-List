@@ -1,5 +1,5 @@
 # Multi-Account Banking Application Classes, Constructors, Encapsulation & Class Variables
-
+# Pratish patel (RU-25-11002)
 import math
 # Global lambda function
 interest_calculator = lambda balance, rate: balance * rate / 100

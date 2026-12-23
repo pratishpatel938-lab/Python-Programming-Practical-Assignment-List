@@ -4,7 +4,7 @@
 (with explicit type casting and validation) to perform: (a) Prime factors & prime check, (b) Armstrong & Palindrome 
 verification, (c) GCD/LCM calculation using operators, and (d) A nested-loop numeric pyramid pattern.
 Use continue to re-prompt invalid choices, pass as a placeholder for a future option, and break to exit.'''
-
+# Pratish patel (RU-25-11002)
 while True:
     print("\n===== NUMBER THEORY & PATTERN SUITE =====")
     print("1. Prime Check and Prime Factors")
